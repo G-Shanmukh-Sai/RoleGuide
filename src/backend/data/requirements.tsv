@@ -1,0 +1,313 @@
+java	Internet	3	3
+java	Java	3	3
+java	OOP	3	3
+java	Java Collections	3	3
+java	DSA	2	1
+java	Git	3	3
+java	SQL	3	3
+java	JDBC	3	3
+java	Maven	3	3
+java	Spring Boot	3	3
+java	REST API	3	3
+java	JPA	2	1
+java	Authentication	3	3
+java	Testing	3	3
+java	Docker	3	3
+java	System Design	3	3
+fullstack	Internet	3	3
+fullstack	HTML	3	3
+fullstack	CSS	3	3
+fullstack	Accessibility	2	1
+fullstack	JavaScript	3	3
+fullstack	Git	3	3
+fullstack	TypeScript	3	3
+fullstack	React	3	3
+fullstack	Java	3	3
+fullstack	OOP	3	3
+fullstack	Java Collections	2	1
+fullstack	SQL	3	3
+fullstack	JDBC	3	3
+fullstack	Maven	3	3
+fullstack	Spring Boot	3	3
+fullstack	REST API	3	3
+fullstack	JPA	2	1
+fullstack	Authentication	3	3
+fullstack	Testing	3	3
+fullstack	Docker	3	3
+fullstack	CI/CD	3	3
+frontend	Internet	3	3
+frontend	HTML	3	3
+frontend	CSS	3	3
+frontend	Accessibility	2	1
+frontend	JavaScript	3	3
+frontend	Git	3	3
+frontend	TypeScript	3	3
+frontend	React	3	3
+frontend	Vue	2	1
+frontend	Angular	2	1
+frontend	REST API	3	3
+frontend	Testing	3	3
+frontend	Playwright	3	3
+frontend	CI/CD	3	3
+python	Internet	3	3
+python	Python	3	3
+python	OOP	3	3
+python	DSA	2	1
+python	Git	3	3
+python	SQL	3	3
+python	Django	3	3
+python	FastAPI	2	1
+python	REST API	3	3
+python	Authentication	3	3
+python	Redis	3	3
+python	Testing	3	3
+python	Docker	3	3
+python	CI/CD	3	3
+python	System Design	3	3
+node	Internet	3	3
+node	JavaScript	3	3
+node	TypeScript	3	3
+node	Git	3	3
+node	Node.js	3	3
+node	Express	3	3
+node	REST API	3	3
+node	SQL	3	3
+node	MongoDB	2	1
+node	Authentication	3	3
+node	Redis	3	3
+node	Testing	3	3
+node	Docker	3	3
+node	CI/CD	3	3
+node	System Design	3	3
+software	Java	3	3
+software	Python	2	1
+software	C++	2	1
+software	OOP	3	3
+software	DSA	3	3
+software	Git	3	3
+software	SQL	3	3
+software	REST API	3	3
+software	Testing	3	3
+software	Architecture	3	3
+software	Linux	3	3
+software	Docker	3	3
+software	CI/CD	3	3
+software	System Design	3	3
+cloud	Linux	3	3
+cloud	Networking	3	3
+cloud	Bash	3	3
+cloud	Python	2	1
+cloud	Git	3	3
+cloud	AWS	3	3
+cloud	Azure	2	1
+cloud	Security Basics	3	3
+cloud	Docker	3	3
+cloud	Terraform	3	3
+cloud	Kubernetes	3	3
+cloud	CI/CD	3	3
+cloud	Monitoring	3	3
+cloud	System Design	3	3
+devops	Linux	3	3
+devops	Networking	3	3
+devops	Bash	3	3
+devops	Python	2	1
+devops	Git	3	3
+devops	CI/CD	3	3
+devops	Docker	3	3
+devops	Terraform	3	3
+devops	AWS	3	3
+devops	Azure	2	1
+devops	Kubernetes	3	3
+devops	Monitoring	3	3
+devops	Security Basics	3	3
+devops	System Design	3	3
+data	Data Analysis Basics	2	3
+data	Excel	3	3
+data	SQL	3	3
+data	Statistics	3	3
+data	Python	3	3
+data	Data Collection	2	3
+data	Data Cleaning	2	3
+data	Pandas	3	3
+data	NumPy	3	3
+data	Data Modeling	3	3
+data	Exploratory Analysis	2	3
+data	Visualization	3	3
+data	Power BI	3	3
+data	Product Analytics	3	3
+data	Business Reporting	2	3
+scientist	Python	3	3
+scientist	SQL	3	3
+scientist	Statistics	3	3
+scientist	NumPy	3	3
+scientist	Pandas	2	1
+scientist	Visualization	3	3
+scientist	Machine Learning	3	3
+scientist	Deep Learning	3	3
+scientist	NLP	2	1
+scientist	Git	3	3
+scientist	MLOps	3	3
+scientist	REST API	3	3
+ai	Python	3	3
+ai	Statistics	3	3
+ai	NumPy	3	3
+ai	Pandas	2	1
+ai	Git	3	3
+ai	SQL	3	3
+ai	Machine Learning	3	3
+ai	Deep Learning	3	3
+ai	NLP	3	3
+ai	Computer Vision	2	1
+ai	LLM Applications	3	3
+ai	REST API	3	3
+ai	Docker	3	3
+ai	MLOps	3	3
+ai	Monitoring	3	3
+dataengineer	Python	3	3
+dataengineer	SQL	3	3
+dataengineer	Linux	3	3
+dataengineer	Git	3	3
+dataengineer	Data Modeling	3	3
+dataengineer	ETL	3	3
+dataengineer	Data Warehouse	3	3
+dataengineer	Spark	3	3
+dataengineer	Kafka	3	3
+dataengineer	Docker	3	3
+dataengineer	AWS	3	3
+dataengineer	Azure	2	1
+dataengineer	Monitoring	3	3
+security	Networking	3	3
+security	Linux	3	3
+security	Security Basics	3	3
+security	Python	3	3
+security	Cryptography	2	1
+security	Network Security	3	3
+security	Web Security	3	3
+security	Authentication	3	3
+security	Security Monitoring	3	3
+security	Monitoring	3	3
+security	AWS	3	3
+security	Azure	2	1
+network	Networking	3	3
+network	Linux	3	3
+network	Bash	3	3
+network	Python	2	1
+network	Network Security	3	3
+network	Cryptography	3	3
+network	Monitoring	3	3
+network	AWS	3	3
+network	Azure	2	1
+network	Terraform	3	3
+android	Kotlin	3	3
+android	Java	3	3
+android	OOP	2	1
+android	Git	3	3
+android	Android	3	3
+android	Accessibility	3	3
+android	REST API	3	3
+android	Mobile Storage	3	3
+android	Authentication	3	3
+android	Testing	3	3
+android	CI/CD	3	3
+ios	Swift	3	3
+ios	OOP	3	3
+ios	Git	3	3
+ios	SwiftUI	3	3
+ios	Accessibility	3	3
+ios	REST API	3	3
+ios	Authentication	3	3
+ios	Testing	3	3
+ios	CI/CD	3	3
+flutter	Dart	3	3
+flutter	OOP	3	3
+flutter	Git	3	3
+flutter	Flutter	3	3
+flutter	Accessibility	3	3
+flutter	REST API	3	3
+flutter	Mobile Storage	3	3
+flutter	Authentication	3	3
+flutter	Testing	3	3
+flutter	CI/CD	3	3
+ux	UX Research	3	3
+ux	Product Analytics	3	3
+ux	Figma	3	3
+ux	UI Design	3	3
+ux	Accessibility	3	3
+ux	Design Systems	3	3
+ux	HTML	3	3
+ux	CSS	2	1
+ux	Technical Writing	3	3
+qa	Manual Testing	3	3
+qa	Git	3	3
+qa	Java	3	3
+qa	Python	2	1
+qa	JavaScript	2	1
+qa	SQL	3	3
+qa	Testing	3	3
+qa	API Testing	3	3
+qa	Selenium	3	3
+qa	Playwright	2	1
+qa	Performance Testing	3	3
+qa	CI/CD	3	3
+qa	Docker	3	3
+dba	SQL	3	3
+dba	Data Modeling	3	3
+dba	Linux	3	3
+dba	Networking	3	3
+dba	PostgreSQL	3	3
+dba	Database Administration	3	3
+dba	Security Basics	3	3
+dba	Monitoring	3	3
+dba	Bash	3	3
+dba	Python	2	1
+dba	AWS	3	3
+dba	Azure	2	1
+dotnet	C#	3	3
+dotnet	OOP	3	3
+dotnet	Git	3	3
+dotnet	SQL	3	3
+dotnet	.NET	3	3
+dotnet	REST API	3	3
+dotnet	Authentication	3	3
+dotnet	Redis	3	3
+dotnet	Testing	3	3
+dotnet	Docker	3	3
+dotnet	CI/CD	3	3
+dotnet	System Design	3	3
+game	C#	3	3
+game	C++	2	1
+game	OOP	3	3
+game	Game Math	3	3
+game	Git	3	3
+game	Unity	3	3
+game	Graphics	3	3
+game	UI Design	3	3
+game	Testing	3	3
+game	Performance Testing	3	3
+game	CI/CD	3	3
+blockchain	JavaScript	3	3
+blockchain	Git	3	3
+blockchain	Networking	3	3
+blockchain	Cryptography	3	3
+blockchain	Blockchain	3	3
+blockchain	Solidity	3	3
+blockchain	Web3	3	3
+blockchain	Web Security	3	3
+blockchain	Testing	3	3
+blockchain	CI/CD	3	3
+architect	Java	3	3
+architect	Go	2	1
+architect	Python	2	1
+architect	OOP	3	3
+architect	DSA	3	3
+architect	Git	3	3
+architect	Architecture	3	3
+architect	System Design	3	3
+architect	SQL	3	3
+architect	Redis	2	1
+architect	REST API	3	3
+architect	Security Basics	3	3
+architect	Docker	3	3
+architect	Kubernetes	3	3
+architect	Monitoring	3	3
+architect	Technical Writing	3	3

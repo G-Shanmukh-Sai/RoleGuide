@@ -1,0 +1,261 @@
+DNS lookup|DNS translates a domain name into records such as an IP address so a browser can locate the correct server. Try comparing the DNS results for two websites using nslookup.
+Domain names|Domain names are human-readable identifiers such as example.com that map to internet resources through DNS. Learn the difference between a root domain, subdomain and top-level domain.
+URL anatomy|A URL identifies a resource using parts such as a scheme, host, path, query and fragment. Practice identifying each part in a real web address.
+IP addresses|An IP address identifies a network interface for routing packets. IPv4 and IPv6 use different address sizes and notation; private addresses are generally used inside local networks.
+Client/server roles|Clients initiate requests and servers receive them, perform work and return responses. A browser requesting a web page is a familiar example of this interaction.
+HTTP methods|HTTP methods communicate the intended action on a resource. GET retrieves data, POST submits data, PUT replaces a representation and DELETE requests removal.
+HTTPS and TLS|HTTPS uses TLS to protect HTTP traffic against eavesdropping and tampering and to authenticate servers through certificates. It is essential for secure web applications.
+Headers|HTTP headers carry metadata about requests and responses, such as content type, caching preferences and authentication information. Inspect them using browser developer tools.
+Status codes|HTTP status codes summarize the outcome of a request: 2xx success, 3xx redirection, 4xx client errors and 5xx server errors. Choose codes that accurately describe API responses.
+Cookies|Cookies are small pieces of data stored by a browser and sent with matching HTTP requests. They can maintain sessions; security flags help reduce misuse.
+Caching|Caching stores reusable results so future requests can be served faster. Learn when cached data becomes stale and how expiration or invalidation keeps results useful.
+JDK/JRE/JVM|The JVM executes Java bytecode, the JRE provides the runtime environment, and the JDK supplies development tools such as javac. Together they explain how Java source becomes a running program.
+Primitive types|Java primitives store basic values such as int, boolean, char and double. Choose a type according to its range, precision and intended meaning.
+Casting|Casting converts a value to another type. Widening numeric conversions are often implicit, while narrowing conversions may lose information and require an explicit cast.
+Operators|Operators perform actions such as arithmetic, comparison, assignment and logical evaluation. Learn precedence and use parentheses when expressions could be ambiguous.
+Control flow|Control flow determines which statements execute and how often. Use conditions, loops and early returns to express decisions and repeated work.
+Methods|Methods group reusable behavior into named operations with parameters and a return type. Breaking a problem into small methods makes code easier to test and maintain.
+Arrays|Arrays store an indexed sequence of values. In Java they have a fixed length; accessing an element by its index is efficient, while insertion into the middle may require shifting elements.
+String immutability|Java String objects cannot be modified after creation. Operations that appear to change a string return another string; StringBuilder is useful for repeated modifications.
+Exceptions|Exceptions signal abnormal conditions during execution. Use appropriate catch blocks and resource cleanup, and avoid silently ignoring errors that your program cannot handle.
+Generics|Generics let classes and methods work with parameterized types while retaining compile-time type checks. For example, a List<String> restricts elements to strings.
+Lambdas|Lambda expressions provide a concise way to express behavior for a functional interface. They are often used with collections, callbacks and stream operations.
+Streams|Streams process sequences of data through operations such as mapping, filtering and reduction. In Java, the Stream API supports composable pipelines without modifying the source collection by default.
+Optional|Java Optional represents a value that may be present or absent. It encourages explicit handling of missing results instead of assuming a reference is non-null.
+Records|Java records provide a concise way to declare classes primarily intended to hold data. They generate accessors, equality, hash code and a string representation from their components.
+Date and time|Date and time APIs model dates, times, durations and time zones. In Java, use java.time types rather than representing every time value as an unstructured string.
+File I/O|File input and output lets applications read and write persistent data. Learn character encodings, buffered streams and safe resource management.
+Threads|A thread is an independent path of execution within a process. Multiple threads can improve responsiveness or throughput, but shared mutable state needs careful coordination.
+Synchronization|Synchronization coordinates access to shared resources so operations do not interfere unexpectedly. In Java, locks and synchronized blocks establish mutual exclusion and memory visibility.
+ExecutorService|ExecutorService manages task execution through an executor rather than requiring callers to create threads manually. Learn submission, Future results and orderly shutdown.
+CompletableFuture|CompletableFuture represents a result that may arrive later and supports composing asynchronous tasks. Learn how to combine operations and handle failures without unnecessarily blocking threads.
+Race conditions|A race condition occurs when a result depends on the unpredictable timing of concurrent operations. Protect shared state with suitable synchronization or immutable data.
+Virtual threads|Virtual threads are lightweight JVM-managed threads designed to make large numbers of blocking I/O tasks practical. They are not a way to make CPU-bound calculations inherently faster.
+Classes|A class defines the structure and behavior of objects, including their fields and methods. Create small classes with clear responsibilities and construct instances to model real data.
+Constructors|A constructor initializes an object's state when it is created. Use parameters and validation to establish a valid starting state for every instance.
+Access modifiers|Access modifiers restrict which code can use classes and members. In Java, public, protected, private and package access help define a clear boundary around implementation details.
+Encapsulation|Encapsulation keeps an object's internal state behind a defined interface. It allows the object to enforce its own rules rather than allowing arbitrary external changes.
+Static members|Static members belong to a class rather than an individual instance. They are useful for shared constants and class-level operations that do not depend on object state.
+Object equality|Object equality determines whether two objects should be treated as equivalent. In Java, equals and hashCode must agree so hash-based collections behave correctly.
+Inheritance|Inheritance lets a class extend another class and reuse or specialize its behavior. Use it when the subclass genuinely satisfies the parent type's contract.
+Composition|Composition builds an object from other objects that provide parts of its behavior. It often offers more flexibility than inheritance by allowing collaborators to be replaced.
+Abstract classes|An abstract class provides shared structure or behavior but cannot be directly instantiated. Subclasses implement any remaining abstract methods.
+Interfaces|An interface defines a contract that implementations agree to satisfy. It allows code to depend on supported behavior rather than a particular concrete class.
+Overloading|Overloading defines multiple methods with the same name but different parameter signatures. The compiler selects a suitable method based on the arguments.
+Overriding|Overriding provides a subclass implementation of an inherited method. Runtime dispatch selects the implementation associated with the actual object.
+SOLID principles|SOLID is a set of five design principles concerning responsibilities, extension, substitutability, interfaces and dependencies. Use them to reason about maintainable object-oriented design rather than treating them as rigid rules.
+ArrayList|ArrayList is a resizable array implementation of Java's List interface. It supports fast indexed access, but insertion or removal near the beginning can require shifting elements.
+LinkedList|LinkedList stores elements as linked nodes. Java's implementation is doubly linked; accessing an arbitrary index requires traversal, while endpoint operations are efficient.
+ArrayDeque|ArrayDeque is a resizable double-ended queue that supports efficient insertion and removal at either end. It is useful for implementing stacks and queues in Java.
+PriorityQueue|PriorityQueue makes the highest-priority element available according to natural ordering or a comparator. Java's implementation uses a heap and is not a fully sorted list.
+HashMap|HashMap stores key-value pairs using hashing. Average lookup and insertion are efficient; keys need consistent equality and hash behavior.
+TreeMap|TreeMap stores key-value pairs ordered by their keys. It supports range queries and logarithmic-time basic operations using a balanced tree.
+LinkedHashMap|LinkedHashMap maintains a predictable iteration order in addition to hash-based lookups. It can preserve insertion order or use access order for cache-like behavior.
+HashSet|HashSet stores unique values with hash-based membership checks. It is useful for detecting duplicates and testing whether a value is present.
+TreeSet|TreeSet maintains unique elements in sorted order. It is useful when you need ordered iteration or range queries rather than only fast membership.
+LinkedHashSet|LinkedHashSet stores unique values while retaining insertion order. Use it when removing duplicates must not reorder the original values.
+Iterator|An iterator traverses elements of a collection without requiring knowledge of its internal representation. Use the collection's supported removal mechanism when modifying during iteration.
+Comparable|Comparable defines the natural ordering of a Java type through compareTo. It lets sorting methods and ordered collections compare objects consistently.
+Comparator|Comparator defines an external ordering rule for objects. You can create different comparators for sorting the same objects by name, price or other properties.
+ConcurrentHashMap|ConcurrentHashMap supports concurrent access to key-value data without locking the entire map for every operation. Use atomic methods such as compute when a compound update must be coordinated.
+Time complexity|Time complexity describes how the number of operations grows as input size increases. Compare common growth rates such as constant, logarithmic, linear and quadratic.
+Strings|Strings represent sequences of characters or text. Learn indexing, slicing or substring operations, searching, comparison and encoding according to the language you use.
+Linked lists|Linked lists store elements in nodes connected through references. They support flexible insertion and removal but do not provide constant-time arbitrary indexed access.
+Stacks|A stack follows last-in, first-out order. It is useful for undo operations, expression evaluation and tracking nested function calls.
+Queues|A queue commonly follows first-in, first-out order. It is useful for scheduling work, buffering requests and breadth-first graph traversal.
+Hash tables|Hash tables use a hash function to map keys into storage locations. Collision handling and suitable key equality enable efficient average-case retrieval.
+Two pointers|The two-pointer technique uses two positions to process a sequence efficiently. It is especially useful for sorted arrays, pair searches and in-place transformations.
+Sliding window|Sliding window maintains information about a moving contiguous range rather than recomputing it from scratch. It can reduce many subarray or substring problems to linear time.
+Prefix sums|Prefix sums store cumulative totals so the sum of a range can be calculated using the difference of two stored values. They are useful for repeated range queries.
+Binary search|Binary search repeatedly halves a sorted or monotonic search space. It finds a target or boundary in logarithmic steps when its assumptions hold.
+Recursion|Recursion solves a problem by calling the same operation on smaller instances. A correct base case and progress toward it are essential to avoid unbounded calls.
+Backtracking|Backtracking explores candidate choices and abandons a branch when it cannot produce a valid solution. It is useful for permutations, constraints and search problems.
+Binary trees|A binary tree is a hierarchical structure in which each node has at most two children. Learn traversals and how binary search trees impose additional ordering rules.
+Heaps|A heap maintains a priority property between parent and child nodes. It efficiently provides an extreme element and is often used to implement priority queues.
+Graphs|Graphs represent objects as vertices connected by edges. They model networks and relationships; choose directed or undirected, weighted or unweighted representations according to the problem.
+BFS and DFS|Breadth-first search visits vertices level by level, while depth-first search explores a branch before returning. Both are fundamental graph traversal strategies.
+Greedy|Greedy algorithms choose a locally attractive option at each step. They are efficient when the problem has properties that make local choices lead to a correct global result.
+Dynamic programming|Dynamic programming reuses solutions to overlapping subproblems. Define a state, transition and base case, then use memoization or tabulation to avoid repeated work.
+Big O|Big O notation describes an asymptotic upper bound on growth. It helps compare algorithm efficiency for large inputs without focusing on machine-specific timings.
+SELECT|SELECT retrieves specified columns or expressions from a table or query result. Practice choosing only the fields you need and using aliases for readable output.
+WHERE|WHERE filters individual rows according to a condition before grouping. It helps restrict query results to records that match the required criteria.
+ORDER BY|ORDER BY sorts query results by one or more expressions. Specify ascending or descending order and include tie-breaking columns when consistent ordering matters.
+DISTINCT|DISTINCT removes duplicate result rows across the selected expressions. Use it when unique combinations are required, not to conceal incorrect joins.
+NULL handling|SQL NULL represents an unknown or missing value. Use IS NULL to test for it and understand how comparisons and aggregate functions treat nulls.
+CASE|CASE evaluates conditions and returns a corresponding value in SQL. It is useful for categorizing records, conditional calculations and custom labels.
+INNER JOIN|An INNER JOIN returns rows whose join condition matches in both inputs. Use it to combine related tables, such as orders and their customers.
+LEFT JOIN|A LEFT JOIN retains all rows from the left input and adds matching values from the right. If no match exists, right-side columns are null.
+GROUP BY|GROUP BY groups rows with matching values so aggregates such as COUNT, SUM and AVG can summarize each group. It is fundamental for reporting.
+HAVING|HAVING filters groups after aggregation. Use it for conditions involving aggregate results, such as customers with more than five orders.
+Subqueries|A subquery is a query nested inside another query. It can provide a set of values, a scalar result or an intermediate table for the outer query.
+CTEs|Common table expressions name intermediate query results using WITH. They can make complex SQL easier to read, and recursive CTEs can traverse hierarchical data.
+Window functions|Window functions calculate values across related rows without collapsing them into a single group. They support ranking, running totals and comparisons with neighboring rows.
+INSERT/UPDATE/DELETE|INSERT adds rows, UPDATE changes existing values and DELETE removes rows. Use careful conditions and transactions when modifying important data.
+Constraints|Constraints enforce database rules such as uniqueness, valid references and allowed values. They help preserve data integrity even when multiple applications write to the database.
+Indexes|Indexes maintain additional structures that speed up selected queries. They use storage and add write overhead, so choose them according to real access patterns.
+Transactions|A transaction groups database operations into a logical unit that can commit or roll back. It helps prevent partial updates and preserves consistency under concurrency.
+EXPLAIN|EXPLAIN shows how a database plans to execute a query. Inspect scans, join strategies and index usage to identify potential performance problems.
+Views|A database view is a named query that presents data through a virtual table. It can simplify repeated queries and expose a controlled representation of underlying tables.
+Driver loading|A JDBC driver translates Java database calls into the database's protocol. Modern JDBC drivers normally register automatically when available on the classpath.
+Connection URL|A JDBC connection URL identifies the database protocol, host, port, database and optional settings. It tells the driver where and how to connect.
+Connection pooling|A connection pool reuses open database connections instead of creating a new connection for every request. It reduces overhead and limits concurrent database usage.
+PreparedStatement|PreparedStatement executes SQL with parameter placeholders. Binding values separately from SQL text improves safety against injection and supports repeated execution.
+ResultSet|ResultSet exposes rows returned by a JDBC query. Move through rows and retrieve typed column values, then close associated resources when finished.
+Parameter binding|Parameter binding supplies values separately from query or command syntax. It improves type handling and prevents untrusted values from being interpreted as executable SQL.
+Batch operations|Batch operations group multiple changes for efficient execution. They reduce repeated round trips but still require appropriate transaction and error handling.
+Commit and rollback|Commit makes transaction changes permanent, while rollback discards uncommitted changes. Use both to ensure related database updates succeed or fail together.
+Try-with-resources|Java try-with-resources automatically closes objects implementing AutoCloseable when a block ends. It is useful for streams, statements and database connections.
+SQLException|SQLException represents a database access error in JDBC. Inspect its message, SQL state and cause while avoiding disclosure of sensitive connection details.
+DAO pattern|A data access object separates persistence operations from application business logic. It gives services a clear interface for reading and writing records.
+POM|Maven's pom.xml describes a project, dependencies, plugins and build settings. It serves as the central configuration for reproducible Java builds.
+Coordinates|Maven identifies artifacts through coordinates such as groupId, artifactId and version. These identify the dependency to retrieve from a repository.
+Dependencies|Dependencies are libraries or components needed by an application. Declare them explicitly, control compatible versions and review unnecessary or vulnerable packages.
+Scopes|Maven dependency scopes determine which classpaths and build phases include a dependency. Examples include compile, test, provided and runtime.
+Repositories|Repositories store versioned build artifacts for retrieval and publication. Maven Central is a common public repository for Java dependencies.
+Plugins|Plugins extend a build tool or application with additional behavior. In Maven, plugins implement tasks such as compilation, testing and packaging.
+Dependency tree|A dependency tree shows direct and transitive dependencies and their resolved versions. It helps diagnose version conflicts and unexpected libraries.
+Maven wrapper|The Maven Wrapper provides scripts to use a project-selected Maven version. It can make builds consistent without requiring each developer to install Maven globally.
+Beans|Spring beans are objects managed by the Spring container. Their dependencies, configuration and lifecycle can be handled by the framework.
+IoC|Inversion of control delegates object creation or coordination to a framework or container. Spring uses it to connect components without requiring each component to construct its dependencies.
+Constructor injection|Constructor injection passes required dependencies when an object is constructed. It makes dependencies explicit and helps test components with substitute implementations.
+Component scanning|Spring component scanning discovers annotated classes and registers them as managed beans. Package organization determines which components are found.
+Profiles|Spring profiles activate different beans or settings for environments such as development and production. They help avoid hardcoding environment-specific configuration.
+Configuration properties|Configuration properties bind external settings to typed application objects. This makes environment-dependent options easier to validate and maintain.
+Controllers|Controllers handle incoming requests and coordinate a response. In Spring, controller methods can map HTTP routes to application service operations.
+DTOs|Data transfer objects define the information passed across an application boundary. They keep API request and response formats separate from internal database entities.
+Validation|Validation checks that supplied data meets expected types, ranges and business rules. Validate on the server even when frontend checks improve user experience.
+Exception handlers|Exception handlers translate failures into appropriate responses and centralize error handling. They should provide useful messages without exposing implementation secrets.
+Filters|Filters intercept or select information as it moves through a processing pipeline. In web applications, servlet filters can handle cross-cutting request tasks; in databases, filters restrict matching records.
+Interceptors|Interceptors run logic before or after selected operations. Web frameworks use them for concerns such as logging, request context and authorization checks.
+Spring Data|Spring Data provides repository abstractions for interacting with data stores. It reduces repetitive data access code while supporting custom queries where needed.
+Actuator|Spring Boot Actuator exposes operational information such as health and metrics. Secure its endpoints and expose only the information needed for monitoring.
+Integration tests|Integration tests verify that multiple components work correctly together, such as an API and database. They complement faster unit tests of isolated logic.
+External configuration|External configuration moves environment-specific settings outside source code. Use environment variables or configuration files to adapt deployment without rebuilding the application.
+Resources|A resource is a named piece of information or functionality, such as a customer or order. In REST, clients interact with resource representations; in infrastructure tools, resources describe managed infrastructure objects.
+URI design|URI design defines consistent identifiers for API resources. Use clear, stable paths and meaningful resource names so clients can understand and navigate the API.
+GET/POST/PUT/PATCH/DELETE|These HTTP methods represent common API operations: retrieval, submission, replacement, partial modification and removal. Use each according to its semantics.
+Idempotency|An operation is idempotent when repeated equivalent requests have the same intended effect as one request. This property helps services handle retries without duplicating changes.
+JSON|JSON is a text format for representing objects, arrays and simple values. It is widely used for data exchange between frontend applications and APIs.
+Request validation|Request validation rejects malformed or unacceptable inputs before business logic runs. Check required fields, types, size limits and allowed values.
+Error payloads|Error payloads provide a structured description of an API failure. Use consistent error codes and useful messages while avoiding internal stack traces and secrets.
+Pagination|Pagination splits large result sets into smaller chunks. Offset or cursor-based approaches reduce response size and improve client navigation.
+Filtering|Filtering selects records or values that satisfy a condition. It helps applications return only relevant data and supports efficient analysis.
+OpenAPI|OpenAPI describes HTTP API operations, inputs and responses in a machine-readable format. It supports documentation, testing and client generation.
+Versioning|Versioning tracks changes to software, interfaces or data formats. For APIs, compatibility planning allows consumers to migrate without unexpected breakage.
+Rate limits|Rate limits restrict how many requests a client can make in a time interval. They help protect service capacity and encourage fair resource use.
+Timeouts|A timeout bounds how long an operation may wait. Set suitable timeouts so slow dependencies do not indefinitely block resources.
+Retries|Retries repeat operations after transient failures. Use limited attempts and backoff, and consider whether repeating the operation is safe.
+CORS|Cross-origin resource sharing controls which other origins a browser allows to read a response. Configure specific trusted origins rather than treating CORS as an authentication system.
+Entity IDs|An entity ID uniquely identifies a persisted object. In JPA, map identifiers explicitly and choose an appropriate generation strategy.
+Column mapping|Column mapping connects entity properties to database columns. Configure names, nullability and types so object and relational representations agree.
+One-to-many|A one-to-many relationship associates one record with multiple related records. Examples include a student and their course enrollments.
+Many-to-many|A many-to-many relationship allows records on both sides to have multiple associations. It is commonly represented through an intermediate join table.
+Cascade|Cascading propagates selected operations from an entity to related entities. Configure it carefully to avoid unintended persistence or deletion of related records.
+Orphan removal|Orphan removal deletes a dependent entity when it is removed from an owning relationship. Use it only when the dependent has no independent lifecycle.
+Persistence context|The JPA persistence context tracks managed entity instances and their changes. It coordinates synchronization with the database within its defined lifecycle.
+JPQL|JPQL queries persistent Java entities and their attributes rather than directly naming database tables. The persistence provider translates queries to database operations.
+Criteria|The JPA Criteria API constructs queries programmatically. It is useful when search conditions need to be assembled dynamically.
+Lazy loading|Lazy loading delays fetching related data until it is needed. It can reduce initial work but may produce extra queries or fail outside an active persistence context.
+N+1 queries|The N+1 problem occurs when one query retrieves a list and additional queries fetch related data separately for each item. Appropriate fetch strategies or batch loading can reduce the overhead.
+Optimistic locking|Optimistic locking detects conflicting updates using a version value rather than holding long-lived locks. A conflicting operation must handle the failure or retry safely.
+Password hashing|Password hashing converts passwords into slow-to-compute, salted verification values. Use established password-hashing algorithms instead of storing plaintext or reversible passwords.
+Salt|A salt is a unique random value combined with a password before hashing. It prevents identical passwords from producing identical stored hashes and frustrates precomputed attacks.
+Sessions|Sessions associate requests with an authenticated user's server-side state. Use unpredictable identifiers, expiration and secure cookies to reduce session misuse.
+Cookie flags|Cookie flags such as HttpOnly, Secure and SameSite constrain how cookies can be accessed or transmitted. They are important protections for session identifiers.
+Permissions|Permissions define allowed actions on protected resources. Enforce them on the backend rather than relying on interface elements being hidden.
+Ownership checks|Ownership checks verify that the authenticated user may access a specific record. They prevent users from changing identifiers to read or modify another user's data.
+CSRF tokens|CSRF tokens help a server verify that state-changing browser requests originated from an intended application interaction. They complement appropriate cookie and origin protections.
+OAuth concepts|OAuth is an authorization framework for delegating limited access to protected resources. Learn clients, scopes, access tokens and authorization flows; identity authentication is addressed separately by OpenID Connect.
+Token expiry|Token expiry limits the period for which a credential remains valid. Handle renewal and revocation carefully so expired or stolen tokens have limited usefulness.
+Logout|Logout ends a user's authenticated session. Invalidate server-side session state and clear relevant client credentials so old sessions cannot continue to authorize requests.
+Assertions|Assertions compare actual results against expected behavior in a test. Clear assertions make failures easier to understand and diagnose.
+Fixtures|Fixtures provide a known starting state or reusable test resources. They make tests more consistent by controlling the data and environment used.
+Boundary cases|Boundary cases examine inputs near important limits, such as empty values or maximum sizes. Errors often occur where conditions change from valid to invalid.
+Mocks|Mocks replace real collaborators with controlled test substitutes. They allow tests to isolate behavior, although overuse can hide integration problems.
+Parameterized tests|Parameterized tests execute the same test logic with several input and expected-result combinations. They reduce repetition while covering diverse cases.
+Regression suite|A regression suite repeats established tests after changes to detect broken existing behavior. Add tests when fixing defects so the same problem is less likely to return.
+Coverage|Test coverage measures which parts of code were exercised by tests. High coverage is useful feedback but does not guarantee that assertions or scenarios are adequate.
+Dockerfile|A Dockerfile defines instructions used to build a container image. It specifies a base image, dependencies, application files and the default startup command.
+Base images|A base image provides the starting filesystem and runtime for a container image. Choose a suitable supported image and keep it updated.
+Layers|Container image layers store filesystem changes created during a build. Reusing unchanged layers improves caching and can make image distribution more efficient.
+Build context|The build context is the collection of files made available to the image builder. Use a .dockerignore file to exclude unnecessary or sensitive files.
+Multi-stage builds|Multi-stage builds separate build tools from runtime files. Copying only required artifacts into the final stage can reduce image size and attack surface.
+Containers|Containers run applications in isolated environments using a shared host operating system kernel. They package dependencies without requiring a separate full virtual machine for each process.
+Ports|Ports identify communication endpoints for network services. Container port publishing maps host connections to a service listening inside the container.
+Volumes|Volumes provide storage whose lifecycle can outlast a container. Use them for persistent data that must survive container replacement.
+Networks|Container networks define how containers communicate with each other and external systems. Choose network boundaries and service names to support controlled connectivity.
+Compose|Docker Compose defines multi-container applications using a configuration file. It coordinates services, networks and volumes for repeatable local development.
+Environment variables|Environment variables provide process-level configuration values. They are useful for settings that vary between environments, but sensitive values still require appropriate secret management.
+Health checks|Health checks test whether a service is functioning as expected. They support monitoring and orchestrators in deciding whether a workload should receive traffic or be restarted.
+Selectors|CSS selectors identify elements to which style rules apply. Learn element, class, ID and attribute selectors to target the intended parts of an interface.
+Specificity|CSS specificity is one factor that determines which competing declarations apply. Keep selectors simple and understand how importance, cascade layers and source order interact.
+Box model|The CSS box model describes content, padding, borders and margins around an element. Understanding box sizing is essential for accurate spacing and dimensions.
+Flexbox|Flexbox is a one-dimensional CSS layout system for arranging elements along a row or column. It handles alignment, spacing and flexible sizing.
+Grid|CSS Grid arranges elements across rows and columns. It is particularly useful for responsive dashboards, cards and structured page layouts.
+Media queries|Media queries apply CSS rules when environmental conditions such as viewport width match. They enable layouts that adapt to phones, tablets and desktops.
+Container queries|Container queries let styles respond to the dimensions of a containing element. They help reusable components adapt independently of the entire viewport.
+Transitions|CSS transitions animate changes between property values over a specified duration. Use subtle transitions to communicate changes without distracting users.
+Custom properties|CSS custom properties store reusable values such as colors or spacing tokens. They participate in the cascade and support consistent themes.
+DOM|The Document Object Model represents a web document as a tree of nodes. JavaScript uses it to read and update page content, attributes and event listeners.
+Closures|A closure is a function together with access to variables from its surrounding lexical scope. It enables private state, callbacks and function factories.
+Promises|Promises represent the eventual success or failure of an asynchronous JavaScript operation. Chain handlers or use async/await to compose operations and handle errors.
+Async/await|Async/await provides syntax for working with asynchronous operations in a readable sequence. Await suspends the current asynchronous task rather than blocking every operation in the runtime.
+Event loop|The event loop coordinates scheduled callbacks and asynchronous work. Understanding task ordering helps explain how JavaScript remains responsive during I/O.
+Debouncing|Debouncing waits until repeated events stop for a specified interval before running an action. It is useful for search inputs and resize handlers.
+JSX|JSX is a syntax extension commonly used to describe React element trees. It allows markup-like expressions to be combined with JavaScript values.
+Props|Props are values supplied to a component by its parent. They allow reusable components to display different content without modifying the parent's state directly.
+useState|React's useState hook adds state to a function component. Calling its setter schedules an update so the interface can reflect the new value.
+useEffect|React's useEffect hook synchronizes a component with external systems after rendering. Specify dependencies and clean up subscriptions or other resources when needed.
+Custom hooks|Custom React hooks package reusable stateful logic into functions. They share behavior rather than automatically sharing state between unrelated components.
+IF|Excel IF checks a condition and returns one result when it is true and another when false. For example, it can label a score as Pass or Fail.
+SUMIFS|SUMIFS adds values whose corresponding records meet multiple conditions. It is useful for totals by region, product category or date range.
+COUNTIFS|COUNTIFS counts records that satisfy multiple criteria. Use it to answer questions such as how many orders match a region and status.
+XLOOKUP|XLOOKUP searches a range for a value and returns a corresponding result from another range. It is useful for matching IDs with names, prices or categories without manually searching rows.
+INDEX/MATCH|INDEX retrieves a value by position, while MATCH finds a value's position within a range. Combining them enables flexible spreadsheet lookups.
+TRIM|TRIM removes unwanted spaces from text in Excel, including repeated ordinary spaces between words. It helps standardize inconsistent text before comparisons and lookups.
+Pivot tables|Pivot tables summarize tabular data by grouping categories and calculating aggregates. They help explore totals, counts and comparisons without writing separate formulas for every group.
+Pivot charts|Pivot charts visualize pivot table summaries and update when their underlying filters or groups change. Use them to communicate trends and comparisons interactively.
+Power Query|Power Query imports and transforms data through a repeatable sequence of steps. It helps clean, combine and refresh data from multiple sources.
+Missing values|Missing values are absent observations that can distort analysis if ignored. Identify why data is missing before deciding whether to retain, remove or impute it.
+Duplicates|Duplicates are repeated records or values that may cause double-counting. Define what makes a record unique before removing duplicate entries.
+Outliers|Outliers are observations unusually far from the rest of the data. Investigate whether they are errors or meaningful events instead of automatically deleting them.
+Imputation|Imputation fills missing data with estimated values using a documented method. It can affect variability and relationships, so evaluate its assumptions and impact.
+Mean|The arithmetic mean is the sum of observations divided by their number. It summarizes central tendency but can be sensitive to extreme values.
+Median|The median is the middle value of ordered observations, or the average of the two middle values for an even number. It is less sensitive to extreme values than the mean.
+Mode|The mode is the value or category that occurs most frequently. It is useful for categorical data and datasets that may have multiple common values.
+Variance|Variance measures the average squared deviation from a mean, with the denominator depending on the population or sample definition. It describes how widely values spread.
+Standard deviation|Standard deviation is the square root of variance. It measures dispersion in the same units as the original observations.
+Correlation|Correlation measures the direction and strength of association between variables. A strong correlation does not by itself establish causation.
+Linear regression|Linear regression models a numerical outcome as a linear combination of predictors. Assess residuals and test performance before relying on predictions.
+DataFrame|A DataFrame is a labeled two-dimensional tabular structure in pandas or similar libraries. It supports column operations, filtering, joins and summaries.
+Series|A pandas Series is a one-dimensional labeled array. It commonly represents a single DataFrame column and supports aligned calculations by index.
+Groupby|Groupby splits data into groups, applies operations and combines results. It is useful for computing metrics for each category or time period.
+Broadcasting|Broadcasting allows NumPy to operate on arrays of compatible shapes without explicitly copying smaller arrays. Learn shape rules to avoid unexpected results.
+Vectorization|Vectorization expresses operations on whole arrays instead of explicit element-by-element Python loops. It often improves speed by using optimized library implementations.
+Bar|A bar chart uses bar length to compare values across discrete categories. Start the quantitative axis at zero when length represents magnitude.
+Histogram|A histogram groups numerical observations into intervals and displays their frequencies. It reveals distribution shape, spread and possible unusual values.
+Scatter|A scatter plot positions pairs of numerical values on two axes. It helps identify associations, clusters and outliers.
+Box plot|A box plot summarizes a distribution using quartiles, a median and whiskers defined by a chosen convention. It is useful for comparing variability between groups.
+Train/test split|A train/test split separates examples used to fit a model from examples used to assess its generalization. Keep test information out of model training and tuning.
+Feature engineering|Feature engineering creates or transforms inputs to make useful patterns available to a model. Fit transformations using training data to avoid leakage.
+Logistic regression|Logistic regression estimates class probabilities using a logistic link in the binary case. It is a useful interpretable baseline for classification tasks.
+Decision trees|Decision trees make predictions through a series of feature-based splits. They are easy to inspect but can overfit without appropriate limits.
+Random forests|A random forest combines many decision trees trained with randomness in samples and features. Aggregating their predictions often improves stability compared with one tree.
+K-means|K-means partitions numerical data into a chosen number of clusters by minimizing within-cluster squared distances. Scale features and inspect cluster quality before interpreting results.
+Cross-validation|Cross-validation repeatedly trains and evaluates a model on different data partitions. It estimates performance more reliably than a single split when the partitioning respects the data structure.
+Overfitting|Overfitting occurs when a model learns training-specific patterns that do not generalize. Compare training and validation performance and use appropriate regularization or simpler models.
+Data leakage|Data leakage occurs when information unavailable at prediction time enters training or evaluation. It can make model performance look unrealistically good.
+Backpropagation|Backpropagation computes gradients of a neural network's loss by applying the chain rule through its operations. An optimizer then uses those gradients to update model parameters.
+Transformers|Transformers use attention-based layers to model relationships between elements in a sequence. They are widely used in language and other machine learning tasks.
+RAG|Retrieval-augmented generation retrieves relevant information and provides it to a language model as context. It can improve grounding, but retrieval quality and output verification still matter.
+Embeddings|Embeddings represent items such as text as numerical vectors. They support similarity search and other machine learning operations based on learned representations.
+EC2|Amazon EC2 provides configurable virtual machines in AWS. Learn instance types, security groups and storage so you can deploy and operate applications.
+S3|Amazon S3 is an object storage service that stores data in buckets. Learn access policies, object keys and lifecycle rules for reliable file storage.
+VPC|A virtual private cloud defines an isolated cloud network. Configure address ranges, subnets, routing and security controls to connect workloads appropriately.
+IAM roles|IAM roles define permissions that trusted users or services can assume. They support temporary credentials and least-privilege access instead of sharing long-lived keys.
+Subnets|Subnets divide a network address range into smaller segments. They help organize routing, connectivity and network isolation.
+Pods|A Kubernetes Pod is the smallest deployable workload unit, containing one or more containers that share network and storage context. Deployments commonly manage replicated Pods.
+Deployments|A Kubernetes Deployment manages the desired number and version of replicated application Pods. It supports controlled rolling updates and replacement of unhealthy workloads.
+ConfigMaps|Kubernetes ConfigMaps store non-sensitive configuration separately from container images. Pods can consume these values as files or environment variables.
+RBAC|Role-based access control assigns permissions through roles rather than ad hoc rules for every user. In Kubernetes and cloud systems, use narrowly scoped roles to limit privileges.
+Rolling updates|Rolling updates replace instances gradually while maintaining service availability where possible. Configure readiness checks and capacity limits to reduce disruption.

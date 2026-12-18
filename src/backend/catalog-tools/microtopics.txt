@@ -1,0 +1,93 @@
+Internet|Web foundations: DNS lookup;Domain names;URL anatomy;IP addresses;Client/server roles|Protocols: HTTP methods;HTTPS and TLS;Headers;Status codes;Cookies;Caching
+Java|Language basics: JDK/JRE/JVM;Primitive types;Casting;Operators;Control flow;Methods;Arrays;String immutability|Advanced language: Exceptions;Generics;Lambdas;Streams;Optional;Records;Date and time;File I/O|Concurrency: Threads;Synchronization;ExecutorService;CompletableFuture;Race conditions;Virtual threads
+OOP|Object model: Classes;Constructors;Access modifiers;Encapsulation;Static members;Object equality|Design: Inheritance;Composition;Abstract classes;Interfaces;Overloading;Overriding;SOLID principles
+Java Collections|Sequences: ArrayList;LinkedList;ArrayDeque;PriorityQueue|Maps and sets: HashMap;TreeMap;LinkedHashMap;HashSet;TreeSet;LinkedHashSet|Working with collections: Iterator;Comparable;Comparator;Generics;ConcurrentHashMap;Time complexity
+DSA|Linear structures: Arrays;Strings;Linked lists;Stacks;Queues;Hash tables|Patterns: Two pointers;Sliding window;Prefix sums;Binary search;Recursion;Backtracking|Advanced: Binary trees;Heaps;Graphs;BFS and DFS;Greedy;Dynamic programming;Big O
+SQL|Query basics: SELECT;WHERE;ORDER BY;DISTINCT;NULL handling;CASE|Relational queries: INNER JOIN;LEFT JOIN;GROUP BY;HAVING;Subqueries;CTEs;Window functions|Database work: INSERT/UPDATE/DELETE;Constraints;Indexes;Transactions;EXPLAIN;Views
+JDBC|Connection lifecycle: Driver loading;Connection URL;Connection pooling;PreparedStatement;ResultSet|Reliable access: Parameter binding;Batch operations;Commit and rollback;Try-with-resources;SQLException;DAO pattern
+Maven|Project structure: POM;Coordinates;Dependencies;Scopes;Repositories|Build tools: Compile;Test;Package;Install;Plugins;Dependency tree;Maven wrapper
+Spring Boot|Core container: Beans;IoC;Constructor injection;Component scanning;Profiles;Configuration properties|Web layer: Controllers;DTOs;Validation;Exception handlers;Filters;Interceptors|Persistence and operations: Spring Data;Transactions;Actuator;Integration tests;External configuration
+REST API|Design: Resources;URI design;GET/POST/PUT/PATCH/DELETE;Idempotency;Status codes|Contracts: JSON;Request validation;Error payloads;Pagination;Filtering;OpenAPI;Versioning|Reliability: Rate limits;Timeouts;Retries;CORS;Authentication
+JPA|Mapping: Entity IDs;Column mapping;One-to-many;Many-to-many;Cascade;Orphan removal|Persistence: Persistence context;JPQL;Criteria;Lazy loading;N+1 queries;Optimistic locking;Transactions
+Authentication|Identity: Registration;Password hashing;Salt;Login validation;Sessions;Cookie flags|Access control: Roles;Permissions;Ownership checks;CSRF tokens;OAuth concepts;Token expiry;Logout
+Testing|Unit tests: Assertions;Fixtures;Boundary cases;Mocks;Parameterized tests|Integration: API tests;Database tests;Test isolation;Regression suite;Coverage;CI test reports
+Docker|Image building: Dockerfile;Base images;Layers;Build context;Multi-stage builds|Runtime: Containers;Ports;Volumes;Networks;Compose;Environment variables;Health checks
+Linux|Command line: Filesystem;Paths;Permissions;Users/groups;Pipes;Redirection|Operations: Processes;Signals;Services;Package managers;SSH;Logs;Disk usage;Environment variables
+Git|Local workflow: Init;Clone;Status;Add;Commit;Diff;Log|Collaboration: Branches;Merge;Rebase;Pull requests;Conflict resolution;Tags;Revert;Gitignore
+HTML|Page structure: Semantic landmarks;Headings;Links;Lists;Tables;Images|Forms: Labels;Inputs;Validation;Buttons;Accessibility attributes;Metadata
+CSS|Visual basics: Selectors;Cascade;Specificity;Box model;Colors;Typography|Layout: Flexbox;Grid;Positioning;Media queries;Container queries;Transitions;Custom properties
+JavaScript|Language: Types;Scope;Closures;Functions;Arrays;Objects;Destructuring|Browser: DOM;Events;Fetch;Storage;Forms;Modules|Async: Promises;Async/await;Event loop;Error handling;Debouncing;JSON
+TypeScript|Types: Primitives;Unions;Interfaces;Type aliases;Narrowing|Advanced types: Generics;Utility types;Mapped types;Type guards;Strict mode;tsconfig
+React|UI building: JSX;Components;Props;Lists and keys;Events;Controlled inputs|State: useState;useEffect;Context;Reducers;Custom hooks;Routing|Quality: Data fetching;Loading/error states;Memoization;Accessibility;Component tests
+Angular|Components: Templates;Bindings;Directives;Pipes;Standalone components|Application: Services;Dependency injection;Routing;Reactive forms;HTTP client;Signals;RxJS;Testing
+Vue|Components: Templates;Directives;Props;Emits;Slots|Reactivity: Ref;Computed;Watch;Composition API;Router;Pinia;Forms;Testing
+Python|Foundations: Types;Strings;Lists;Tuples;Sets;Dictionaries;Loops;Functions|Practical Python: Comprehensions;Modules;Virtual environments;Exceptions;Files;Generators;Decorators;Typing
+Django|Web framework: Project/apps;URL routing;Views;Templates;Forms|Database and auth: Models;Migrations;QuerySets;Admin;Sessions;Permissions;Testing
+FastAPI|API design: Routes;Path parameters;Query parameters;Pydantic schemas;Validation|Service development: Dependencies;Async endpoints;OpenAPI;Exception handlers;Security dependencies;Testing
+Node.js|Runtime: Event loop;CommonJS;ES modules;npm;Package scripts|Server: File system;Streams;Buffers;HTTP;Environment variables;Async errors;Worker threads
+Express|Routing: Routers;Path parameters;Middleware;JSON parser;Static files|API patterns: Validation;Error middleware;CORS;Authentication;Request logging;Integration tests
+MongoDB|Documents: BSON;Collections;ObjectId;CRUD;Embedded data|Queries: Filters;Projection;Aggregation;Indexes;Schema validation;Transactions;Replication concepts
+Redis|Data types: Strings;Hashes;Lists;Sets;Sorted sets|Patterns: TTL;Cache-aside;Counters;Pub/sub;Persistence;Eviction;Connection pooling
+System Design|Foundations: Requirements;Capacity estimates;Latency;Throughput;Availability|Scaling: Load balancers;Caching;Replication;Sharding;Queues;CDNs|Trade-offs: Consistency;Idempotency;Backpressure;Failure recovery;Observability
+Networking|Network basics: OSI layers;TCP/IP;MAC;IPv4/IPv6;Subnetting;CIDR|Services: DNS;DHCP;NAT;HTTP;TLS;Routing;VLANs;TCP vs UDP
+AWS|Compute and storage: EC2;Lambda;S3;EBS;RDS|Networking and identity: VPC;Subnets;Security groups;IAM roles;Load balancers|Operations: CloudWatch;Auto Scaling;Budgets;Backup;Shared responsibility
+Azure|Compute: Virtual machines;App Service;Functions;Containers|Resources: Resource groups;Virtual networks;Storage accounts;Azure SQL;Managed identities;RBAC|Operations: Azure Monitor;Budgets;Backup;Availability zones
+Kubernetes|Objects: Pods;Deployments;ReplicaSets;Services;Namespaces|Configuration: ConfigMaps;Secrets;Volumes;Ingress;Resource requests|Operations: Probes;Rolling updates;Autoscaling;RBAC;Logs;Helm
+Terraform|Configuration: Providers;Resources;Variables;Outputs;Data sources|Workflow: Init;Plan;Apply;State;Remote backend;Modules;Drift;Imports
+CI/CD|CI: Git triggers;Build stages;Linting;Unit tests;Artifacts;Caching|CD: Environments;Secrets;Approvals;Deployment strategies;Rollback;Release tagging
+Monitoring|Signals: Metrics;Logs;Traces;SLIs;SLOs|Operations: Dashboards;Alert rules;Alert routing;Incident triage;Postmortems;Synthetic checks
+Bash|Shell basics: Variables;Quoting;Exit codes;Arguments;Conditionals|Automation: Loops;Functions;Pipes;grep;sed;awk;Cron;Error handling
+Excel|Data preparation: Tables;Data types;Sorting;Filtering;Remove duplicates;Text to columns|Formulas: IF;SUMIFS;COUNTIFS;XLOOKUP;INDEX/MATCH;TRIM;TEXT;DATE functions|Analysis: Pivot tables;Pivot charts;Conditional formatting;Power Query;Data validation
+Statistics|Descriptive: Mean;Median;Mode;Range;Variance;Standard deviation;Quartiles;IQR|Probability: Events;Conditional probability;Normal distribution;Binomial distribution;Sampling|Inference: Confidence intervals;Hypothesis tests;P-values;Correlation;Linear regression;Bias
+Pandas|Data structures: Series;DataFrame;Read CSV;Read Excel;Indexing;Filtering|Cleaning: Missing values;Duplicates;Type conversions;String cleaning;Outliers|Analysis: Groupby;Aggregation;Merge;Pivot;Reshape;Datetime;Rolling windows
+NumPy|Arrays: ndarray;Shape;Dtype;Indexing;Slicing;Reshape|Computation: Broadcasting;Vectorization;Aggregations;Random sampling;Matrix multiplication;NaN handling
+Visualization|Choosing charts: Bar;Line;Scatter;Histogram;Box plot;Heatmap|Tools: Matplotlib;Seaborn;Plotly;Tableau|Communication: Axis labels;Scales;Color encoding;Annotations;Dashboard layout;Avoid misleading charts
+Power BI|Preparation: Power Query;Data connectors;Transformations;Relationships;Star schema|DAX and reporting: Measures;Calculated columns;CALCULATE;Filter context;Slicers;Drill-through;Publishing;Row-level security
+Machine Learning|Workflow: Problem framing;Train/test split;Preprocessing;Feature engineering;Pipelines|Models: Linear regression;Logistic regression;Decision trees;Random forests;Boosting;SVM;K-means|Evaluation: Cross-validation;Precision/recall;ROC AUC;RMSE;Overfitting;Hyperparameter tuning;Data leakage
+Deep Learning|Foundations: Tensors;Neurons;Activation functions;Loss functions;Backpropagation|Training: Optimizers;Batching;Learning rates;Regularization;Dropout;Normalization|Architectures: CNNs;RNNs;Attention;Transformers;Transfer learning;GPU basics
+NLP|Text processing: Tokenization;Normalization;Stop words;N-grams;TF-IDF|Models: Word embeddings;Sequence models;Attention;Transformers;Fine-tuning|Evaluation: Text classification;NER;Summarization;Translation;Precision/recall;Error analysis
+Computer Vision|Images: Pixels;Color spaces;Resizing;Normalization;Augmentation|Models: CNNs;Classification;Object detection;Segmentation;Transfer learning|Evaluation: IoU;mAP;Confusion matrix;Inference speed;Dataset bias
+LLM Applications|Foundations: Tokens;Context windows;Prompt structure;Structured output;Embeddings|Retrieval: Chunking;Vector search;Reranking;RAG;Citations|Delivery: Tool calling;Evaluation datasets;Hallucination checks;Prompt injection defense;Privacy;Cost and latency
+MLOps|Reproducibility: Dataset versioning;Experiment tracking;Model registry;Environment pinning|Deployment: Batch inference;Online serving;CI/CD;Canary releases|Monitoring: Drift;Model metrics;Data quality;Retraining triggers;Rollback;Audit trails
+Data Modeling|Relational: Entities;Attributes;Primary keys;Foreign keys;Cardinality;Normalization|Analytics: Facts;Dimensions;Grain;Star schema;Slowly changing dimensions;Surrogate keys
+ETL|Extract: APIs;Databases;Files;Incremental extraction|Transform: Schema validation;Deduplication;Type conversion;Joins;Data quality|Load: Batch writes;Upserts;Idempotency;Scheduling;Retries;Lineage
+Spark|Foundations: Driver/executors;Partitions;DataFrames;Lazy evaluation|Processing: Spark SQL;Joins;Aggregations;Shuffle;Caching;Parquet|Operations: Job UI;Skew;Resource tuning;Structured streaming;Checkpointing
+Kafka|Core: Topics;Partitions;Offsets;Producers;Consumers;Consumer groups|Reliability: Replication;Acknowledgments;Retention;Delivery guarantees;Schema evolution;Lag monitoring
+Data Warehouse|Modeling: Fact tables;Dimensions;Star schema;Grain|Storage and query: Columnar storage;Partitioning;Clustering;OLAP;Materialized views|Operations: Incremental loads;Data lineage;Quality tests;Access controls
+Security Basics|Principles: Confidentiality;Integrity;Availability;Least privilege;Defense in depth|Risk: Asset inventory;Threat modeling;Vulnerability management;Security policies;Incident response;Awareness
+Cryptography|Primitives: Hashing;Salt;MACs;Symmetric encryption;Public-key encryption|Protocols: Digital signatures;Key exchange;Certificates;TLS;Key rotation;Secure randomness
+Web Security|Defensive practices: Input validation;Output encoding;Parameterized queries;CSRF protection|Access and configuration: Broken access control;Session security;Security headers;Dependency scanning;Secure logging;Threat modeling
+Security Monitoring|Detection: Log sources;SIEM;Detection rules;Indicators;Baseline behavior|Response: Alert triage;False positives;Incident classification;Evidence preservation;Containment planning;Reporting
+Network Security|Controls: Firewalls;ACLs;Network segmentation;VPN;IDS/IPS|Operations: Secure DNS;Network logs;Patch management;Certificate management;Zero trust;Traffic baselining
+Kotlin|Language: Val/var;Null safety;Data classes;Extensions;Sealed classes;Collections|Async: Coroutines;Suspend functions;Flows;Structured concurrency;Exception handling
+Android|Foundations: Activities;Lifecycle;Manifest;Permissions;Resources|Compose: Composables;State;Layouts;Lazy lists;Navigation;ViewModel|Delivery: Room;Networking;WorkManager;Testing;App signing
+Mobile Storage|Local: Preferences;Files;SQLite;Room or platform ORM|Reliability: Cache invalidation;Offline sync;Migrations;Encrypted storage;Conflict resolution;Backup
+Swift|Language: Optionals;Structs;Classes;Protocols;Extensions;Generics|Concurrency: Async/await;Tasks;Actors;Error handling;Memory management
+SwiftUI|UI: Views;Modifiers;Stacks;Lists;Navigation;Forms|State: State;Binding;Observable models;Environment;Async loading;Accessibility;Previews
+Dart|Language: Types;Null safety;Collections;Classes;Mixins;Generics|Async: Futures;Streams;Async/await;Exceptions;Packages;Testing
+Flutter|UI: Widgets;Layout constraints;Themes;Forms;Navigation;Responsive design|State and delivery: Stateful widgets;State management;HTTP;Local storage;Platform permissions;Widget testing;Build flavors
+Accessibility|Foundations: Semantic structure;Keyboard navigation;Focus order;Accessible names|Checks: Contrast;Text resizing;Screen readers;Form errors;Reduced motion;WCAG testing
+UX Research|Discovery: Research questions;Interviews;Surveys;Observation;Recruiting|Synthesis: Affinity mapping;Personas;Journey maps;Usability tests;Prioritization;Research ethics
+Figma|Canvas: Frames;Components;Variants;Auto layout;Constraints|Workflow: Styles;Variables;Prototypes;Interactive components;Design handoff;Libraries
+UI Design|Foundations: Typography;Spacing;Color;Grid systems;Visual hierarchy|Patterns: Buttons;Forms;Navigation;Cards;Empty states;Error states;Responsive layout
+Design Systems|Foundations: Design tokens;Color roles;Typography scales;Spacing scales|Components: Variants;States;Accessibility;Documentation;Versioning;Governance
+Manual Testing|Planning: Requirements review;Test scenarios;Test cases;Test data;Traceability|Techniques: Boundary values;Equivalence classes;Decision tables;Exploratory tests;Regression;Defect reports
+API Testing|Requests: Methods;Headers;Auth;Query parameters;JSON bodies|Validation: Status codes;Schema assertions;Negative cases;Collections;Environment variables;Mock servers;Contract tests
+Selenium|Automation: WebDriver;Locators;Waits;Forms;Windows and frames|Framework: Page objects;Test data;Screenshots;Parallel runs;Flaky test diagnosis;CI integration
+Playwright|Automation: Locators;Auto-waiting;Assertions;Browser contexts;Fixtures|Quality: Network mocking;Trace viewer;Screenshots;Cross-browser projects;Parallel tests;CI reports
+Performance Testing|Planning: Workload models;Concurrent users;Ramp-up;Baseline|Metrics: Latency percentiles;Throughput;Error rate;CPU/memory;Bottleneck analysis;Load vs stress tests
+PostgreSQL|SQL: Schemas;Data types;Constraints;CTEs;Window functions|Operations: Index types;EXPLAIN ANALYZE;MVCC;Vacuum;Backups;Replication;Roles
+Database Administration|Operations: Users and roles;Privileges;Backup;Restore;Recovery objectives|Performance: Index maintenance;Query plans;Connection pools;Replication lag;Monitoring;Capacity planning
+C++|Language: Types;References;Pointers;Functions;Classes;RAII|Library: STL containers;Iterators;Algorithms;Smart pointers;Templates;Move semantics;Debugging
+C#|Language: Types;Properties;Classes;Interfaces;Generics;Delegates|Runtime: LINQ;Collections;Async/await;Exceptions;Nullable types;Dependency injection
+.NET|Web: ASP.NET Core routing;Controllers;Middleware;Model binding;Validation|Persistence: Entity Framework;Migrations;LINQ queries;Transactions|Delivery: Configuration;Authentication;Logging;Integration tests;Hosting
+Unity|Editor: Scenes;GameObjects;Components;Prefabs;Assets|Gameplay: Input;Physics;Colliders;Animation;UI;Audio;Script lifecycle|Delivery: Profiling;Build settings;Play mode tests;Asset optimization
+Game Math|Vectors: Dot product;Cross product;Magnitude;Normalization|Geometry: Matrices;Transforms;Quaternions;Interpolation;Collision bounds;Coordinate systems
+Graphics|Pipeline: Vertices;Triangles;Rasterization;Shaders;Textures|Rendering: Lighting;Materials;Camera projection;Depth buffers;Post-processing;GPU profiling
+Solidity|Language: Value types;Mappings;Structs;Functions;Events;Modifiers|Contracts: Storage;Memory;Calldata;Interfaces;Inheritance;Gas costs|Safety: Access control;Reentrancy prevention;Unit tests;Testnet deployment;Audit basics
+Blockchain|Foundations: Hashes;Blocks;Transactions;Consensus;Finality|Applications: Wallets;Public keys;Smart contracts;Gas;Test networks;Decentralized storage
+Web3|Integration: RPC endpoints;ABI;Contract reads;Contract writes;Wallet connection|Quality: Transaction receipts;Network switching;Error handling;Testnet testing;Event logs;User confirmations
+Go|Language: Structs;Interfaces;Slices;Maps;Errors;Packages|Concurrency: Goroutines;Channels;Select;Context;Mutexes;Testing;HTTP server
+Architecture|Design: Layers;Modules;Boundaries;Dependency inversion;Domain modeling|Patterns: Modular monolith;Microservices;Event-driven design;Ports and adapters;ADR;Architecture fitness checks
+Product Analytics|Measurement: Events;Properties;KPIs;Funnels;Conversion rates|Analysis: Cohorts;Retention;Segmentation;A/B tests;Attribution;Instrumentation quality
+Technical Writing|Planning: Audience;Purpose;Information hierarchy;Terminology|Writing: Procedures;Examples;API references;Diagrams;Review workflow;Versioned docs

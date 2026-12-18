@@ -1,0 +1,312 @@
+@java
+Java backend developers build the server-side logic behind websites, mobile apps and enterprise software. They receive requests, validate information, apply business rules and store or retrieve data securely. Their work keeps applications reliable when many people use them together.
+Design REST APIs and business logic;Manage SQL transactions and database access;Write tests, fix bugs and review performance;Work with frontend developers and deployment teams
+In banks, retailers and logistics companies, Java teams build payment workflows, customer account systems, inventory services and order-processing APIs. A developer might implement an order endpoint that checks stock, saves an order and returns its status without double-booking inventory.
+Library API|Build book search, borrowing and return endpoints with overdue checks.|Java, Spring Boot, MySQL
+Employee directory|Store employee and department records with CRUD endpoints and validation.|Java, JDBC, MySQL
+Expense tracker API|Record expenses, categories and monthly totals for a small team.|Java, REST, SQL
+Inventory service|Track stock movements and reject orders when stock is insufficient.|Spring Boot, JPA, transactions
+Helpdesk backend|Manage support tickets, assignments, status transitions and role-based access.|Spring Security, REST, MySQL
+Appointment booking|Handle available time slots, cancellation and conflicting bookings.|Spring Boot, SQL, unit tests
+Order processing platform|Coordinate orders, inventory and simulated payment outcomes with idempotency and retries.|Spring Boot, messaging, Docker
+Banking ledger simulator|Record transfers atomically, maintain an audit trail and reconcile balances using fictional accounts.|Java, SQL transactions, tests
+Enterprise document workflow|Build approval stages, access controls, audit events and background notifications.|Spring Boot, PostgreSQL, queues
+@fullstack
+Java full stack developers build both the user interface and the backend of a web application. They connect forms and dashboards to Java services and databases, making complete features usable from the browser to the server.
+Build responsive pages and forms;Implement Java APIs and database models;Integrate authentication and authorization;Test and deploy complete features
+Organizations hire full stack developers to deliver internal portals, HR systems, education platforms and e-commerce applications. A typical assignment is building an employee leave request screen, its approval API and a manager dashboard.
+Student records portal|Create screens to add, edit and search student records with persistent storage.|HTML, CSS, Java, MySQL
+Personal budget dashboard|Show spending categories and monthly summaries using Java APIs.|JavaScript, Java, SQL
+Library portal|Let students search books and librarians record loans and returns.|HTML, Java, JDBC
+Placement preparation portal|Connect skill profiles, role recommendations and learning progress to a database.|Java, REST, MySQL, CSS
+Leave management system|Let employees request leave and managers approve or reject requests with an audit trail.|Spring Boot, JavaScript, SQL
+Online shop demo|Build product browsing, cart, checkout simulation and order history.|Spring Boot, frontend, MySQL
+Multi-tenant helpdesk|Provide isolated organization accounts, tickets, permissions and reporting.|Java, React, SQL, Docker
+Hospital appointment portal|Build a fictional patient booking and staff scheduling system with access controls.|Java, REST, SQL, tests
+Warehouse operations dashboard|Track purchase orders, stock adjustments and supplier reports with concurrent updates.|Java, frontend, transactions
+@frontend
+Frontend developers create the part of a website that users see and interact with. They convert designs into accessible interfaces, connect to backend APIs and make pages responsive, fast and easy to use.
+Implement layouts and reusable components;Handle forms, state and API responses;Improve accessibility and page performance;Collaborate with designers and backend engineers
+Companies build customer storefronts, account dashboards, booking screens and internal administration tools. A frontend developer may redesign a checkout flow so it works on phones, displays validation errors and handles failed API calls gracefully.
+Portfolio website|Build a responsive personal site with semantic HTML and accessible navigation.|HTML, CSS
+Product listing page|Create product cards, search and category filters using sample JSON.|JavaScript, CSS Grid
+Weather dashboard|Display weather data or mock responses with loading and error states.|JavaScript, Fetch API
+E-commerce storefront|Build product detail, cart and accessible checkout screens backed by mock APIs.|React, routing, state
+Analytics dashboard|Present filterable charts and tables with responsive layouts.|React, chart library
+Team task board|Implement drag-and-drop tasks, status filters and persistent mock data.|React, TypeScript
+Component design system|Create reusable accessible form, table and dialog components with documented variants.|TypeScript, React, tests
+Large catalog interface|Implement pagination, caching, search and performance measurement on a large sample dataset.|React, API caching, profiling
+Collaborative editor UI|Build a document editing interface with simulated live presence, conflict and reconnect states.|TypeScript, WebSocket, tests
+@python
+Python backend developers build web services, automation and data-connected applications. They turn business requirements into Python code, APIs, database queries and background jobs.
+Create APIs and validation schemas;Integrate databases and external services;Automate repetitive tasks;Test and monitor background jobs
+Teams use Python for booking services, internal automation, analytics APIs and data-heavy products. For example, a support team may need a service that processes uploaded CSV files, validates records and reports failures.
+Contact API|Create contact CRUD endpoints with schema validation.|Python, FastAPI, SQLite
+File organizer|Sort sample files by extension and write a summary report.|Python, pathlib
+Task tracker API|Store tasks with due dates and status filters.|Flask, SQL
+Report generation service|Accept CSV uploads, validate fields and generate summaries asynchronously.|FastAPI, Pandas, SQL
+Support ticket service|Implement login, assignment and searchable ticket history.|Django, PostgreSQL
+Booking API|Manage appointment slots and reject conflicting requests.|FastAPI, SQL, pytest
+Document processing pipeline|Queue uploads, extract text, record errors and provide job status endpoints.|Python, Celery, Redis
+Subscription service simulator|Track plan changes, renewal events and retry failed mock payments.|Django, transactions, queues
+Data ingestion platform|Accept batched events, deduplicate them and expose aggregate queries.|FastAPI, PostgreSQL, Docker
+@node
+Node.js backend developers use JavaScript or TypeScript to implement web APIs, real-time services and asynchronous workflows. They design request handling, database interactions and communication between applications.
+Implement asynchronous API endpoints;Manage authentication and database access;Build real-time and background services;Test error handling and performance
+Companies use Node.js for messaging services, live notifications, commerce APIs and backend-for-frontend services. A developer might build a delivery status service that pushes updates to customers when an order changes state.
+Notes API|Create and search notes using validated JSON endpoints.|Node.js, Express, SQLite
+URL shortener|Generate short identifiers and redirect to stored links safely.|Express, database
+Task manager service|Add tasks, deadlines and completion filters.|Node.js, REST, SQL
+Real-time chat demo|Send messages between authenticated users and persist conversation history.|Node.js, WebSocket, database
+Booking service|Create availability endpoints with reservation conflict checks.|TypeScript, Express, SQL
+Notification hub|Queue simulated email or in-app notifications and retry failures.|Node.js, Redis, queues
+Order event gateway|Accept order events, deduplicate messages and deliver live updates.|TypeScript, queues, WebSocket
+API aggregation service|Combine mock supplier APIs with timeouts, caching and partial failure handling.|Node.js, Redis, tests
+Collaborative task backend|Synchronize team boards and enforce workspace permissions under concurrent changes.|Node.js, PostgreSQL, WebSocket
+@software
+Software development engineers design, implement and maintain software features across different products. They use algorithms, data structures, testing and software design to solve practical problems and keep code maintainable.
+Translate requirements into working code;Choose suitable algorithms and data structures;Write tests and review code;Debug and improve existing software
+Product companies assign engineers features such as search, scheduling, catalog management and data processing. A typical task is improving a search feature so it returns correct results efficiently even as the dataset grows.
+Contact search utility|Implement sorted search and prefix matching for local contacts.|Java, DSA
+File indexer|Index filenames and words from a sample directory for fast lookup.|Python or Java, hash maps
+Task scheduler|Order tasks by priority and due date using a heap.|Java, priority queue
+Route planning simulator|Compute shortest routes in a fictional transport network.|Graphs, Dijkstra, Java
+Document search engine|Build an inverted index and rank matching documents.|Data structures, APIs
+Scheduling service|Allocate meeting rooms while detecting time conflicts.|Java, SQL, tests
+Distributed job simulator|Design worker scheduling, retries and duplicate-job protection.|Java, queues, concurrency
+High-volume catalog search|Benchmark indexed searching, caching and pagination across large synthetic data.|Algorithms, SQL, profiling
+Feature flag platform|Create versioned flags, rules, audit logs and a client evaluation library.|Java, API design, testing
+@cloud
+Cloud engineers provision and operate computing infrastructure on cloud platforms. They select networking, compute, storage and security services to keep applications available while managing cost and operational risks.
+Configure virtual networks and compute;Manage identity and least-privilege access;Set up backups and monitoring;Automate infrastructure and troubleshoot outages
+Organizations use cloud engineers to host websites, migrate internal applications, manage storage and prepare disaster recovery. For instance, a team may need an application deployed behind a load balancer with private database access and alerts for failures.
+Static website deployment|Host a sample site on object storage or a local cloud emulator; document access settings.|Object storage, IAM
+Virtual server lab|Deploy a small web server and restrict inbound network access.|Linux, VM, firewall
+Backup exercise|Back up sample files and verify that restores work.|Cloud storage, backup tools
+Three-tier environment|Separate web, application and database layers in a sandbox network.|VPC, VM, database
+Infrastructure template|Provision repeatable development infrastructure and destroy it after testing.|Terraform, IAM
+Monitoring setup|Collect application metrics and configure a test outage alert.|Cloud monitoring, logs
+Highly available web demo|Design and test redundant app instances behind a load balancer.|Cloud networking, scaling
+Disaster recovery simulation|Restore a fictional service from backups and measure recovery time.|Backups, infrastructure as code
+Cost-controlled sandbox platform|Create tagged environments with budgets, permissions and automated cleanup.|Terraform, IAM, monitoring
+@devops
+DevOps engineers improve the way software moves from source code to running environments. They automate builds, testing, deployment and monitoring while helping teams recover quickly from failures.
+Build CI/CD pipelines;Package software into containers;Manage infrastructure configuration;Monitor deployments and incidents
+Software teams use DevOps for repeatable releases, staging environments, production monitoring and rollback. An engineer might replace manual deployments with a tested pipeline that deploys a new version and rolls back if health checks fail.
+Build pipeline|Run compilation and unit tests automatically on sample commits.|Git, CI
+Containerized web app|Package a small service and document its runtime configuration.|Docker
+Log monitor|Collect sample service logs and flag repeated errors.|Linux, shell scripting
+CI/CD staging pipeline|Build, test and deploy an application to a local staging environment.|GitHub Actions, Docker
+Multi-service Compose lab|Run an app, database and cache with health checks.|Docker Compose
+Infrastructure automation|Provision a repeatable sandbox and validate configuration changes.|Terraform, Ansible
+Kubernetes release workflow|Deploy an app with readiness probes, rolling updates and rollback.|Kubernetes, CI/CD
+Observability platform|Connect metrics, logs and traces and simulate an incident.|Prometheus, Grafana, OpenTelemetry
+GitOps environment|Manage versioned deployment manifests and demonstrate drift correction.|Kubernetes, GitOps, Helm
+@data
+Data analysts turn raw data into understandable reports and business insights. They clean records, write queries, calculate metrics and communicate findings so managers can make evidence-based decisions.
+Clean and validate datasets;Query data with SQL and spreadsheets;Build dashboards and KPIs;Explain findings and limitations to stakeholders
+Retailers analyze sales and stock, HR teams study workforce trends and service companies track customer support performance. An analyst might compare monthly revenue by region and product, identify declining sales and explain possible reasons with supporting charts.
+Student performance analysis|Analyze sample marks, attendance and subject averages; present a simple report.|Excel, charts
+Retail sales summary|Calculate revenue, top products and monthly trends from sample transactions.|Excel, pivot tables
+Customer survey report|Clean missing responses and summarize satisfaction by category.|Excel, SQL
+E-commerce sales dashboard|Combine orders and product tables; visualize revenue and repeat purchases.|SQL, Power BI
+Inventory analysis|Identify slow-moving products and possible stock shortages using historical sample data.|Python, Pandas, SQL
+Support performance report|Analyze response times, resolution rates and ticket categories.|SQL, Tableau
+Customer cohort analysis|Track retention by signup month and explain differences between groups.|SQL, Python, BI
+Executive KPI dashboard|Build a reconciled dashboard across sales, costs and operations with documented metric definitions.|SQL, Power BI, data modeling
+Marketing funnel analysis|Analyze fictional campaign events, conversion stages and channel performance with caveats.|SQL, Python, visualization
+@scientist
+Data scientists use statistics, experimentation and machine learning to answer business questions and build predictive models. They evaluate data quality, choose features and measure whether models work on unseen examples.
+Explore data and define hypotheses;Build and evaluate predictive models;Design experiments and analyze uncertainty;Communicate results and model limitations
+Organizations use data science for demand forecasting, churn modeling, anomaly detection and product experiments. A scientist might estimate future demand and compare a forecasting model against a simple historical baseline before recommending its use.
+House price model|Train a regression model on public or synthetic housing data and report held-out error.|Python, Pandas, scikit-learn
+Customer segmentation|Group fictional customer records and interpret cluster characteristics.|Python, clustering
+Survey statistics|Estimate confidence intervals and compare groups using sample data.|Python, statistics
+Churn prediction|Build a classifier and evaluate precision, recall and leakage risks.|scikit-learn, SQL
+Demand forecasting|Compare seasonal baselines and forecasting models using time-ordered splits.|Python, time series
+Experiment analysis|Analyze a simulated A/B test with effect sizes and uncertainty.|Statistics, Python
+Credit risk modeling exercise|Evaluate a fictional loan dataset with calibration and fairness checks; no real lending decisions.|Python, ML, evaluation
+Probabilistic forecasting|Produce prediction intervals for simulated inventory demand and backtest them.|Time series, uncertainty
+Model monitoring study|Simulate data drift, compare model performance and document retraining triggers.|Python, ML pipelines
+@ai
+AI/ML engineers turn machine learning models into usable software features. They build training and inference pipelines, evaluate quality and latency, and monitor models after deployment.
+Prepare datasets and train models;Implement model inference APIs;Evaluate accuracy, latency and failure modes;Monitor versions, drift and deployment quality
+Companies use ML engineers for product recommendations, document classification, image inspection and customer-support assistants. A developer might deploy a model that classifies support tickets and routes uncertain cases to a human reviewer.
+Image classifier|Train a small model on a public labeled image dataset and evaluate its mistakes.|Python, PyTorch
+Text category classifier|Classify sample messages into categories using a baseline model.|Python, scikit-learn
+Recommendation baseline|Recommend sample products using popularity and similarity methods.|Python, Pandas
+Document classification API|Expose a tested model through an API with confidence and fallback handling.|FastAPI, ML, Docker
+FAQ retrieval assistant|Retrieve answers from a curated document set and cite matching passages.|Embeddings, retrieval, evaluation
+Defect detection prototype|Detect defects in a public or synthetic image set and measure false alarms.|Computer vision, PyTorch
+Production-style inference service|Version models, benchmark latency and compare rollback behavior.|MLflow, API, containers
+RAG knowledge assistant|Build a citation-based assistant with retrieval evaluation and tests for unanswerable queries.|Vector search, LLM, evaluation
+ML monitoring pipeline|Track drift and accuracy on synthetic delayed labels and alert on degradation.|MLOps, metrics, automation
+@dataengineer
+Data engineers build reliable pipelines that collect, transform and deliver data for analysis and machine learning. They design schemas, manage storage and make data processing reproducible.
+Ingest batch and streaming data;Design warehouse schemas and transformations;Validate data quality and lineage;Schedule and monitor pipelines
+Organizations need pipelines to combine sales, customer and operational events into trusted datasets. A data engineer might automate daily ingestion from multiple stores and validate that totals match source records before publishing a dashboard table.
+CSV ingestion job|Load sample CSV files into SQL tables with type and duplicate checks.|Python, SQL
+Weather data pipeline|Fetch or replay sample weather records and store dated partitions.|Python, database
+Simple warehouse schema|Create facts and dimensions for fictional retail transactions.|SQL, dimensional modeling
+Scheduled ETL pipeline|Transform daily sales files with retries and data-quality assertions.|Airflow, Python, SQL
+Incremental warehouse load|Process changed records without duplicating previously loaded rows.|SQL, dbt
+Event stream exercise|Send synthetic events to a broker and aggregate per-minute counts.|Kafka, Python
+Lakehouse pipeline demo|Process partitioned files with schema checks and versioned tables.|Spark, Parquet, lakehouse tools
+Streaming analytics pipeline|Handle late events, deduplication and checkpoint recovery.|Kafka, Spark
+Data quality platform|Track freshness, schema changes and failed checks across multiple sample datasets.|Orchestration, SQL, metadata
+@security
+Cybersecurity analysts protect systems and information by monitoring security events, assessing risks and helping teams respond to incidents. They document findings and recommend safeguards rather than attempting unauthorized access.
+Analyze logs and alerts;Review access control and configuration;Investigate suspicious activity in authorized environments;Document incidents and remediation
+Organizations operate security monitoring, vulnerability management and incident response programs. An analyst may investigate unusual login patterns, verify whether an alert is legitimate and recommend account protection measures.
+Security log dashboard|Analyze synthetic login events and flag repeated failures.|Python, logs
+Access control audit|Review permissions in a fictional organization and document least-privilege improvements.|IAM concepts, spreadsheets
+Security awareness site|Build a guide explaining password safety, phishing indicators and reporting procedures.|HTML, security fundamentals
+Incident triage lab|Classify synthetic alerts, assemble timelines and write an incident report.|SIEM lab, logs
+Configuration review|Audit a locally owned sandbox against a documented hardening checklist.|Linux, configuration auditing
+Threat detection rules|Create and test defensive rules against synthetic event data.|SIEM, detection engineering
+Security monitoring pipeline|Collect sandbox logs, correlate events and tune false positives.|SIEM, log pipeline
+Incident response exercise|Simulate a fictional compromised account using prepared logs and test containment procedures.|Incident response, audit logs
+Risk management dashboard|Track fictional assets, security findings, owners and remediation deadlines.|Python, SQL, reporting
+@network
+Network engineers design and maintain the connections that allow devices and services to communicate. They configure network addressing, routing, switching and access controls, then troubleshoot connectivity problems.
+Plan IP addressing and network segmentation;Configure routers, switches and firewalls;Monitor connectivity and performance;Document network changes and recovery procedures
+Organizations need office networks, secure branch connectivity, data-center networking and reliable internet access. A network engineer might segment guest devices from business systems and verify that approved applications remain reachable.
+Small office network|Design a simulated network with IP addresses and basic connectivity tests.|Packet Tracer, TCP/IP
+Subnet planner|Calculate and document address ranges for fictional departments.|Subnetting, Python
+DNS lab|Configure local name resolution and diagnose test lookup failures.|Linux, DNS
+Department VLAN design|Segment a simulated office and test permitted inter-VLAN routes.|VLAN, routing
+Network monitoring lab|Collect availability and latency metrics from local test devices.|SNMP concepts, monitoring
+Branch connectivity design|Create a simulated branch network with redundant routes.|Routing, simulation
+Enterprise network simulation|Design redundant switching, routing and controlled access for a multi-site lab.|Network simulation, ACLs
+Network automation tool|Validate and compare configuration snapshots from authorized simulated devices.|Python, configuration templates
+Resilience testing lab|Simulate link failures and measure recovery across a redundant topology.|Routing, monitoring
+@android
+Android developers create native applications for Android phones and tablets. They build screens, handle device lifecycle and permissions, integrate APIs and store data reliably on the device.
+Develop Kotlin screens and navigation;Manage app state and local storage;Integrate APIs and device capabilities;Test behavior across devices and lifecycle changes
+Organizations build Android apps for shopping, delivery, education, field work and customer accounts. A developer may implement an offline-friendly inventory scanner so field workers can record items and synchronize later.
+Habit tracker|Build daily habit screens with local persistence.|Kotlin, Compose, Room
+Notes app|Create editable notes with search and deletion.|Kotlin, Room
+Unit converter app|Build accessible input forms and validated conversions.|Compose, Kotlin
+Expense tracker|Add categories, summaries and offline storage.|Compose, Room, ViewModel
+Campus events app|Fetch mock event data and support favorites and loading states.|Kotlin, REST, caching
+Field inventory app|Record sample items with camera or manual input and local data.|Kotlin, device APIs, Room
+Offline-first delivery demo|Queue fictional delivery updates and reconcile them after reconnecting.|Kotlin, WorkManager, APIs
+Multi-screen shopping app|Implement cart, mock checkout, account state and UI tests.|Compose, architecture, REST
+Device-aware accessibility app|Build a responsive app with accessibility testing and configuration-change handling.|Kotlin, Compose, testing
+@ios
+iOS developers build native apps for iPhone and iPad. They use Swift and Apple frameworks to create responsive screens, manage data and integrate device capabilities while following platform usability conventions.
+Build SwiftUI or UIKit interfaces;Manage navigation, state and persistence;Integrate network APIs and permissions;Test app lifecycle and accessibility
+Companies use iOS apps for commerce, finance, travel and productivity. An iOS developer may build a booking experience that handles slow connections, presents accessible forms and keeps a user's reservations up to date.
+Reading list app|Save books and reading status locally.|Swift, SwiftUI
+Daily journal|Create editable entries with date filters and persistence.|SwiftUI, SwiftData
+Tip calculator|Build a validated accessible calculator interface.|Swift, SwiftUI
+Travel planner|Show saved itineraries and mock destination responses.|SwiftUI, URLSession
+Budget app|Record fictional spending and display category summaries.|SwiftData, Charts
+Appointment app|Fetch availability from a mock service and handle booking errors.|Swift, async/await
+Offline travel companion|Cache itineraries and reconcile queued edits after reconnecting.|Swift, persistence, concurrency
+Shopping application|Build product search, cart and mock purchase flow with UI tests.|SwiftUI, API, testing
+Accessible productivity app|Support dynamic type, keyboard navigation where appropriate and robust state restoration.|SwiftUI, accessibility, XCTest
+@flutter
+Flutter developers create applications for multiple platforms using Dart and shared widgets. They build interfaces, manage application state and connect apps to services while adapting the experience to different screens.
+Build responsive Flutter widgets;Manage state and navigation;Integrate APIs and local persistence;Test and package cross-platform applications
+Organizations use Flutter for customer portals, booking apps, field-service apps and internal tools that need a shared mobile codebase. A developer may deliver an appointment app for both Android and iOS with consistent behavior.
+To-do app|Build task lists with filters and local storage.|Flutter, Dart
+Recipe browser|Show searchable sample recipes in responsive cards.|Flutter widgets, JSON
+Quiz app|Track answers, calculate scores and show results.|Dart, Flutter
+Booking app|Display available appointments from mock APIs and validate booking forms.|Flutter, REST, state management
+Expense dashboard|Record transactions and show category charts with persistence.|Flutter, SQLite
+Campus service app|Provide announcements, search and favorites with offline caching.|Flutter, API, storage
+Cross-platform retail app|Build search, cart, simulated checkout and robust app state.|Flutter, state management, tests
+Offline field inspection app|Capture fictional inspection records and synchronize queued changes.|Flutter, local database, background sync
+Multi-platform design system|Create adaptive components and test them across screen sizes and platforms.|Flutter, accessibility, widget tests
+@ux
+UI/UX designers research user needs and design interfaces that make digital products understandable and usable. They map user journeys, create prototypes and test designs before and during development.
+Research users and business requirements;Map journeys and information architecture;Create wireframes and interactive prototypes;Conduct usability tests and collaborate with engineers
+Organizations hire designers for customer onboarding, banking interfaces, employee tools and service portals. A designer may investigate why users abandon a form, prototype a simpler version and test whether people can complete it more easily.
+Login redesign|Sketch an accessible login and registration experience with clear error states.|Figma, wireframes
+Mobile food menu|Design navigation, item detail and order summary screens.|Figma, visual hierarchy
+Campus navigation prototype|Map student needs and prototype finding facilities.|User journeys, Figma
+Appointment booking experience|Research a fictional clinic workflow and test a booking prototype.|Interviews, Figma, usability tests
+E-commerce checkout redesign|Map friction points and test a simplified accessible checkout.|Prototyping, accessibility
+Employee dashboard|Design information hierarchy and task flows for fictional staff.|Figma, interaction design
+Enterprise design system|Specify component variants, tokens, accessibility rules and documentation.|Figma, design tokens
+Service journey redesign|Map an end-to-end fictional public service and validate a prototype with participants.|Service design, research
+Analytics product redesign|Prototype complex filtering, chart exploration and accessible reporting with usability findings.|UX research, data visualization
+@qa
+QA and test automation engineers help teams find defects and verify that software meets requirements. They design test cases, automate repeatable checks and communicate reproducible failures to developers.
+Analyze requirements and design test scenarios;Automate UI and API checks;Report defects with reproducible evidence;Maintain regression suites and evaluate release quality
+Companies use QA teams to validate commerce checkout, financial workflows, mobile apps and internal platforms. A tester might verify that discounts, stock limits and payment failure messages behave correctly before a release.
+Login test plan|Write positive, negative and boundary test cases for a local demo.|Manual testing, test cases
+Calculator unit tests|Cover arithmetic and invalid inputs in a small program.|JUnit or pytest
+API smoke tests|Validate status codes and response fields on a local sample API.|Postman, REST
+Web regression suite|Automate search, login and cart checks on a test application.|Playwright or Selenium
+API integration tests|Test data creation, authorization and error responses in a sandbox.|REST Assured, SQL
+Defect reporting dashboard|Track severity, reproduction steps and fix verification for sample bugs.|Issue tracking, reporting
+CI test framework|Run tagged API and browser tests in CI with clear failure artifacts.|Playwright, CI, reporting
+Performance test lab|Measure response latency under controlled load against your own test service.|JMeter or k6, metrics
+Resilient end-to-end suite|Use test fixtures, isolated data and failure diagnostics to reduce flaky tests.|Automation framework, Docker
+@dba
+Database administrators manage database systems so information remains available, consistent and protected. They configure access, backups, monitoring and performance settings, and help developers diagnose slow queries.
+Manage database users and permissions;Monitor query performance and capacity;Plan and verify backups and restores;Support schema changes and reliable operations
+Organizations rely on DBAs for transaction databases, reporting stores and internal records. A DBA may investigate slow order queries, review execution plans and test an index change before approving it.
+Library database schema|Create tables, constraints and sample queries for book loans.|MySQL, SQL
+Backup and restore lab|Back up a local test database and verify restored row counts.|MySQL tools
+Access permissions exercise|Create fictional user roles and verify permitted operations.|SQL, privileges
+Query tuning lab|Compare execution plans before and after adding suitable indexes.|MySQL, EXPLAIN
+Database health dashboard|Collect synthetic or local query and connection metrics.|SQL, monitoring
+Migration exercise|Version schema changes and test safe rollback on sample data.|SQL, migrations
+Replication lab|Configure local test replication and verify behavior during a simulated outage.|MySQL replication, monitoring
+Recovery readiness exercise|Restore a sandbox database to a target state and document recovery checks.|Backup, binary logs
+High-volume database tuning|Benchmark synthetic workloads and investigate locks, indexes and connection limits.|SQL, profiling, transactions
+@dotnet
+.NET backend developers use C# and the .NET platform to build APIs and enterprise services. They implement business logic, database access and background jobs with a focus on maintainability and security.
+Develop ASP.NET Core endpoints;Manage data models and transactions;Implement authentication and validation;Write automated tests and troubleshoot services
+Companies use .NET for HR portals, insurance systems, retail services and internal business applications. A developer may implement a purchasing approval API that validates amounts and records manager decisions.
+Book catalog API|Implement validated CRUD endpoints for books and authors.|C#, ASP.NET Core
+Employee directory|Store department and employee data in a relational database.|C#, EF Core, SQL
+Task service|Create tasks with due dates and status filters.|ASP.NET Core, SQLite
+Purchase approval API|Implement approval states, roles and audit records for mock requests.|ASP.NET Core, EF Core
+Inventory management service|Record stock adjustments and prevent negative quantities.|C#, SQL, transactions
+Support ticket backend|Provide user roles, ticket assignment and search.|ASP.NET Core, authentication
+Enterprise order service|Process fictional orders with reliable event handling and idempotency.|.NET, messaging, Docker
+Multi-tenant reporting API|Enforce organization isolation and generate aggregate reports.|ASP.NET Core, SQL, tests
+Background processing platform|Queue long-running jobs with retries, status and monitoring.|.NET worker services, queues
+@game
+Game developers implement interactive gameplay, controls, physics, user interfaces and game systems. They collaborate with designers and artists to turn concepts into enjoyable, performant experiences.
+Implement game mechanics and controls;Manage scenes, assets and game state;Optimize frame rate and memory;Playtest, debug and refine gameplay
+Game studios build gameplay features, menus, level systems and multiplayer experiences; training companies also create interactive simulations. A developer may implement an enemy behavior system and tune it based on playtesting feedback.
+2D platformer|Build movement, jumping, collisions and checkpoints.|Unity or Godot
+Puzzle game|Create a grid-based puzzle with win conditions and reset.|Game engine, logic
+Arcade score game|Implement scoring, timers and restartable levels.|C# or GDScript
+Top-down adventure|Add enemy state machines, inventory and multiple levels.|Game engine, AI states
+Physics driving demo|Build vehicle controls and timed track challenges.|Unity, physics
+Level editor prototype|Let users place objects and save simple levels.|Game engine, serialization
+Multiplayer arena demo|Implement local or sandboxed network synchronization and match rules.|Game networking, profiling
+Procedural world generator|Generate seeded levels and validate navigable paths.|Algorithms, game engine
+Training simulation|Create a fictional equipment training scenario with scored tasks and replay.|Game engine, UI, testing
+@blockchain
+Blockchain developers build applications that use distributed ledgers or smart contracts when shared transaction history and programmable rules are useful. They evaluate trade-offs and test contracts carefully before any deployment.
+Design and test smart contracts;Integrate applications with ledger interfaces;Review permissions and contract invariants;Evaluate transaction costs and security risks
+Organizations may prototype supply-chain traceability, credential verification and shared audit records. A developer might build a test-network proof of concept that records shipment events across fictional partners without storing private data on-chain.
+Local contract counter|Write and test a simple state-changing contract on a local chain.|Solidity, local test network
+Credential registry demo|Store hashes of fictional credentials and verify matching records.|Solidity, hashing
+Voting simulation|Build a non-binding classroom poll contract with duplicate-vote checks.|Solidity, tests
+Supply-chain event demo|Record fictional shipment milestones and build a simple history interface.|Solidity, web frontend
+Testnet escrow simulator|Model fictional escrow states and test permitted transitions with no real funds.|Solidity, contract tests
+Shared document verification|Verify document hashes and handle revocation in a test environment.|Smart contracts, frontend
+Contract security test suite|Test authorization, invariants and failure cases for a locally owned contract.|Foundry or Hardhat, Solidity
+Traceability platform prototype|Build event indexing and a dashboard for simulated partners.|Solidity, event indexer, API
+Permissioned ledger evaluation|Compare a local shared-ledger prototype with a conventional database and document trade-offs.|Distributed ledger, database design
+@architect
+Software architects design the high-level structure of systems, choosing boundaries, communication patterns and quality attributes. They work with teams to balance reliability, security, cost and maintainability. It is usually a role reached after substantial engineering experience.
+Translate business needs into system designs;Define component boundaries and data flows;Evaluate trade-offs and document decisions;Review reliability, security and maintainability with teams
+Organizations use architects to plan platform migrations, integrate systems and design services that handle growth. An architect may evaluate whether to keep a modular monolith or split a system into services, considering team ownership and failure modes.
+Library system design|Draw components, data model and request flows for a small library app.|UML, architecture diagrams
+Architecture decision log|Compare two database designs for a fictional catalog and record the reasoning.|ADRs, SQL design
+Modular application prototype|Separate a small app into clear domain modules with tests.|Java or Python, modular design
+Order system architecture|Design and prototype inventory and order boundaries, error handling and interfaces.|API design, domain modeling
+Integration design|Connect mock services with contracts and document timeout and retry behavior.|REST, messaging, diagrams
+Performance architecture study|Benchmark a small app with and without caching and explain trade-offs.|Caching, metrics, load tests
+Migration architecture plan|Design a staged migration from a fictional legacy monolith with rollback checkpoints.|Architecture, migration planning
+Resilient service prototype|Test service failure, circuit breaking and recovery in a sandbox.|Distributed systems, observability
+Multi-tenant platform design|Prototype tenant isolation, authorization, data boundaries and capacity planning.|System design, security, databases

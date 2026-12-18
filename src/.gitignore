@@ -1,0 +1,47 @@
+# Java compiled output, dependencies and archives
+/backend/out/
+/backend/lib/
+/out/
+/lib/
+*.class
+*.jar
+*.war
+*.zip
+
+# Local account data and database files
+/local-data/
+*.db
+*.sqlite
+*.sqlite3
+*.properties
+
+# Private credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.jks
+secrets/
+credentials.json
+api-key.txt
+api_key.txt
+
+# IDE/editor and operating-system files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, temporary files and Python caches
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
